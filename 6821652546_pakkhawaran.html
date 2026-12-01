@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+</head>
+<body>
+    <h1 style="color: rgb(10, 10, 142);">Participant Registration</h1>
+    <p>Please fill out the form below to register for the event. Fields marked with an asterisk (*) are required.</p>
+    <form>
+        <p>
+            <label for="First name">First Name *</label><br>
+            <input type="text" id="First name" name="First name" placeholder="Enter your first name" required minlength="3" maxlength="40">
+        </p>
+
+        <p>
+            <label for="Last Name">Last Name *</label><br>
+            <input type="text" id="Last Name" name="Last Name" placeholder="Enter your last name" required minlength="3" maxlength="40">
+        </p>
+
+        <p>
+            <label for="email">Email Address *</label><br>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+        </p>
+
+        <p>
+            <label for="dob">📅 Date of Birth *</label><br>
+            <input type="date" id="dob" name="dob" required>
+        </p>
+
+        <p>
+            <label for="School Name">School Name</label><br>
+            <input type="text" id="School Name" name="School Name" placeholder="Enter your school name" required minlength="3" maxlength="40">
+        </p>
+
+        <p>
+            <label for="level">Level</label><br>
+            <select id="level" name="level">
+                <option value="open">Open</option>
+                <option value="high-school">High School</option>
+                <option value="university">University</option>
+                <option value="graduate">Graduate</option>
+            </select>
+        </p>
+
+        <p>
+           <label for="password">Create Password *
+            <span class="help-icon" title="Password must be at least 6 characters and no more than 15 characters long.">?</span></label><br>
+            <input type="password" id="password" name="password" placeholder="Enter your password" required minlength="6" maxlength="15">
+        </p>
+
+        <p>
+            <label for="Confirm Crate Password">Confirm Create Password *</label><br>
+            <input type="password" id="confirm-password" name="confirm-password" placeholder="Confirm Create Password" required minlength="6" maxlength="15">
+        </p>
+
+        <p>
+            <button type="submit" style="color: rgb(255, 255, 255); background-color: rgb(10, 10, 142);">Register</button>
+        </p>
+    </form>
+</body>
+</html>
